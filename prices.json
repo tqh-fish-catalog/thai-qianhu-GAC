@@ -6,7 +6,9 @@
     "HM-FANSY BETTA_MALE (AA)": { "price": 13.00, "pack": 360 },
     "PKHM - CANDY DUMBO_MALE (N)": { "price": 10.00, "pack": 360 },
     "PKHM FANCY BETTA_MALE (MB)": { "price": 12.50, "pack": 360 },
-    "PKHM HELLBOY+STAR TAIL_MALE (N) & FEMALE (FN)": { "price": 6.25, "pack": 400 }
+    "PKHM HELLBOY+STAR TAIL_MALE (N) & FEMALE (FN)": { "price": 6.25, "pack": 400 },
+    "PKHM THAI FLAG BETTA_MALE (TH)": { "price": 18.00, "pack": 360 },
+    "PKHM STAR DUST_MALE (SD)": { "price": 25.00, "pack": 360 }
   },
   "fish": {}
 }
