@@ -1,7 +1,7 @@
 {
   "defaults": {
     "PKHM LAONG-DAO MALE (LA)": { "price": 15.00, "pack": 360 },
-    "PKHM RED-HELLBOY MALE (RH)": { "price": 7.00, "pack": 360 },
+    "PKHM RED-HELLBOY MALE (RH)": { "price": 6.25, "pack": 360 },
     "PKHM GIANT BETTA MALE (G)": { "price": 8.00, "pack": 360 },
     "HM-FANSY BETTA_MALE (AA)": { "price": 13.00, "pack": 360 }
   },
